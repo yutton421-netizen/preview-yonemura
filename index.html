@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>米村牧場チーズ工房プラッツ｜江別市のナチュラルチーズ工房</title>
+<meta name="description" content="北海道江別市角山の米村牧場チーズ工房プラッツ。昭和21年に始まった牧場で乳牛を飼い、自家製ミルクでナチュラルチーズを手作りしています。直売所と喫茶もあります。チーズの購入やお問い合わせは、電話かメールでどうぞ。">
+<meta property="og:title" content="米村牧場チーズ工房プラッツ｜江別市のナチュラルチーズ工房">
+<meta property="og:description" content="原野は牧場に。ミルクはチーズに。江別で生まれる味。自家製ミルクで作るナチュラルチーズの工房です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=1200&amp;h=756&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%236e210c'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23fefeed' font-family='serif'%3E米%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500;700&amp;family=Noto+Sans+JP:wght@400;500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "米村牧場チーズ工房プラッツ",
+  "address": { "@type": "PostalAddress", "addressRegion": "北海道", "addressLocality": "江別市", "streetAddress": "角山555" },
+  "telephone": "011-384-6288",
+  "email": "yone1024@plum.plala.or.jp"
+}
+</script>
+<style>
+:root {
+  /* 色：納屋の赤茶・ミルクの生成り・チーズの山吹（山吹はボタンだけ） */
+  --barn: #6e210c;
+  --night: #2a1009;
+  --cream: #fefeed;
+  --cream-deep: #f4edd2;
+  --accent: #e8a72b;
+  --line: rgba(110, 33, 12, .36);
+  /* 文字 */
+  --head: "Kaisei Decol", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --fs-xl: 64px;
+  --fs-h: 26px;
+  --fs-s: 20px;
+  --fs-b: 16px;
+  --fs-n: 12px;
+  /* 余白・角 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 4px;
+  --bar: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--cream); color: var(--night); font: 400 var(--fs-b)/1.8 var(--sans); line-break: strict; overflow-wrap: anywhere; text-wrap: pretty; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--head); font-weight: 500; line-height: 1.4; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; background: #8a6a4c; filter: saturate(.86) contrast(1.05) sepia(.14); }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 var(--pad); }
+.section { padding: var(--section) 0; }
+.dark { --line: rgba(254, 254, 237, .4); background: var(--barn); color: var(--cream); }
+.deep { background: var(--cream-deep); }
+.phrase { display: inline-block; }
+.label { margin-bottom: 16px; font: 500 var(--fs-n)/1.4 var(--head); letter-spacing: .24em; }
+.title { font-size: var(--fs-h); letter-spacing: .08em; }
+.section:not(.dark) .title, .section:not(.dark) .sub { color: var(--barn); }
+.sub { font-size: var(--fs-s); letter-spacing: .06em; }
+.photo { overflow: hidden; border-radius: var(--radius); }
+.link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ボタン */
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 4px; border: 1px solid currentColor; border-radius: var(--radius); font-size: 14px; font-weight: 500; line-height: 1.4; text-align: center; text-decoration: none; white-space: nowrap; transition: opacity .3s ease; }
+.button:hover { opacity: .84; }
+.button-main { border-color: var(--accent); background: var(--accent); color: var(--night); }
+
+/* ヘッダー */
+.header { position: absolute; z-index: 3; inset: 0 0 auto; color: var(--cream); }
+.header-inner { display: flex; align-items: center; min-height: 56px; }
+.brand { font: 500 14px/1.4 var(--head); letter-spacing: .12em; }
+
+/* ファーストビュー */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--night); color: var(--cream); }
+.hero-photo { position: absolute; inset: 14% 0 12%; overflow: hidden; }
+.hero-photo img { animation: zoom 20s ease-out both; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, #2a1009, rgba(42, 16, 9, .64) 12%, rgba(42, 16, 9, .04) 32%, rgba(42, 16, 9, .04) 52%, rgba(42, 16, 9, .8) 72%, #2a1009 92%); }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero-inner { position: relative; display: flex; flex-direction: column; justify-content: space-between; padding-top: 56px; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.hero-name { font-size: 48px; font-weight: 700; line-height: 1.1; letter-spacing: .08em; }
+.hero-name span { display: block; white-space: nowrap; }
+.hero-copy { font: 500 22px/1.5 var(--head); letter-spacing: .08em; }
+.hero-copy .phrase, .final-title .phrase { display: block; white-space: nowrap; }
+.hero-sub { margin: 8px 0 16px; }
+
+/* 選ばれる理由 */
+.reasons { display: grid; gap: 64px; margin-top: 40px; }
+.reason { display: grid; gap: 24px; }
+.reason-photo { aspect-ratio: 3 / 2; }
+.reason:nth-child(odd) .reason-photo { margin-left: calc(var(--pad) * -1); border-radius: 0 var(--radius) var(--radius) 0; }
+.reason:nth-child(even) .reason-photo { margin-right: calc(var(--pad) * -1); border-radius: var(--radius) 0 0 var(--radius); }
+.reason-number { display: flex; align-items: center; gap: 16px; color: var(--barn); font: 500 32px/1 var(--head); }
+.reason-number::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+.reason h3 { margin-top: 16px; }
+.reason p { margin-top: 8px; }
+
+/* チーズ */
+.cheese { padding-top: 0; }
+.wide-photo { height: 64vw; max-height: 720px; border-radius: 0; }
+.cheese .wrap { padding-top: 64px; }
+.ripe { margin-top: 64px; }
+.ripe-number { font: 700 var(--fs-xl)/1 var(--head); letter-spacing: .04em; }
+.ripe-number small { margin-left: 8px; font-size: 24px; font-weight: 500; }
+/* 熟成棚：12か月分のチーズを1列に並べ、右へ行くほど色を深くする */
+.shelf { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; align-items: end; margin-top: 24px; border-bottom: 1px solid var(--line); }
+.shelf i { aspect-ratio: 1; border-radius: 50%; background: hsl(calc(50 - var(--n) * 2) calc(76% - var(--n) * 2%) calc(93% - var(--n) * 3.4%)); }
+.js .shelf.fade i { opacity: 0; transition: opacity .6s ease calc(var(--n) * .1s); }
+.js .shelf.is-visible i { opacity: 1; }
+.shelf-note { display: flex; justify-content: space-between; margin-top: 8px; font-size: var(--fs-n); letter-spacing: .08em; }
+.cheese-text { display: grid; gap: 40px; margin-top: 64px; }
+.tall-photo { aspect-ratio: 4 / 5; margin-right: calc(var(--pad) * -1); border-radius: var(--radius) 0 0 var(--radius); }
+.cheese-text p { margin-top: 16px; }
+
+/* ホエーミルク豚・直売所と喫茶 */
+.pair { display: grid; gap: 64px; margin-top: 40px; }
+.pair .photo { aspect-ratio: 4 / 3; }
+.pair h3 { margin-top: 24px; }
+.pair p:last-child { margin-top: 8px; }
+
+/* 牧場の歩み */
+.history { position: relative; display: flex; align-items: center; min-height: 640px; overflow: hidden; padding: 120px 0; background: var(--night); }
+.back-photo { position: absolute; inset: 0; }
+.back-photo::after { content: ""; position: absolute; inset: 0; background: rgba(42, 16, 9, .56); }
+.history .wrap { position: relative; display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 24px; }
+.history-title { font-size: 32px; letter-spacing: .16em; line-height: 1.6; writing-mode: vertical-rl; white-space: nowrap; }
+.upright { display: inline-block; width: 1em; margin-bottom: .16em; line-height: 1; letter-spacing: 0; text-align: center; writing-mode: horizontal-tb; }
+.history-text { align-self: flex-end; max-width: 20em; }
+.history-text p + p { margin-top: 16px; }
+
+/* お買い物の案内 */
+.shops { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.shops li { padding: 24px 0; border-top: 1px solid var(--line); }
+.shops p { margin-top: 4px; }
+.shops-note { margin-top: 24px; }
+
+/* アクセス */
+.access-grid { display: grid; gap: 40px; margin-top: 40px; }
+.access-grid > * { min-width: 0; }
+.facts { align-self: start; border-bottom: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 80px 1fr; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); }
+.facts dt { font-weight: 500; }
+.facts .link { margin: -8px 0; }
+.access-note { margin-top: 24px; }
+.map { margin: 0 calc(var(--pad) * -1); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; background: #d9cfae; filter: saturate(.7) sepia(.12); }
+.map .link { margin: 8px var(--pad) 0; }
+
+/* よくある質問 */
+.faq-list { margin-top: 40px; border-bottom: 1px solid var(--line); }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: 500 17px/1.6 var(--head); letter-spacing: .02em; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-button[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 32px 24px 0; }
+
+/* 最終CTA */
+.final { position: relative; overflow: hidden; padding: 160px 0 96px; background: var(--night); }
+.final .back-photo::after { background: linear-gradient(to bottom, rgba(42, 16, 9, .4), rgba(42, 16, 9, .8) 56%); }
+.final .wrap { position: relative; }
+.final-title { font-size: 26px; letter-spacing: .08em; line-height: 1.6; }
+.final-text { margin: 24px 0 40px; }
+.final .buttons { grid-template-columns: 1fr; gap: 16px; max-width: 720px; }
+.final .button { min-height: 72px; font-size: 18px; }
+
+/* フッター */
+.footer { padding: 64px 0 40px; }
+.footer-name { margin-bottom: 16px; color: var(--barn); font: 700 24px/1.4 var(--head); letter-spacing: .08em; }
+.footer .note { margin-top: 24px; font-size: var(--fs-n); }
+.footer .credit { margin-top: 40px; font-size: 11px; opacity: .8; }
+
+/* 固定バー（スマホだけ。ファーストビューを過ぎてから出す） */
+.fixed-bar { position: fixed; z-index: 10; inset: auto 0 0; padding-bottom: env(safe-area-inset-bottom); background: var(--accent); color: var(--night); transition: transform .3s ease, visibility .3s; }
+.js .fixed-bar:not(.is-shown) { visibility: hidden; transform: translateY(100%); }
+.fixed-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); font-weight: 500; letter-spacing: .08em; text-decoration: none; }
+.fixed-bar a:focus-visible { outline-offset: -8px; }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-visible { opacity: 1; transform: none; }
+.late { --delay: .1s; }
+
+@media (max-width: 374px) {
+  .hero-name { font-size: 40px; }
+  .hero-copy, .final-title { font-size: 20px; }
+  .buttons .button { font-size: 13px; }
+}
+@media (min-width: 768px) {
+  :root { --fs-xl: 120px; --fs-h: 40px; --fs-s: 24px; --pad: 40px; --section: 120px; }
+  body { padding-bottom: 0; }
+  .fixed-bar { display: none; }
+  .button { font-size: 16px; }
+  .header-inner { min-height: 72px; }
+  .brand { font-size: 16px; }
+  .hero-inner { padding-top: 88px; padding-bottom: 64px; }
+  .hero-name { font-size: 68px; line-height: 1.2; }
+  .phone-only { display: none; }
+  .hero-copy { font-size: 40px; }
+  .hero-sub { margin: 16px 0 32px; }
+  .hero .buttons { max-width: 480px; gap: 16px; }
+  .reasons { gap: 96px; margin-top: 64px; }
+  .reason { grid-template-columns: 7fr 5fr; gap: 64px; align-items: center; }
+  .reason:nth-child(even) { grid-template-columns: 5fr 7fr; }
+  .reason:nth-child(even) > :first-child { order: 2; }
+  .reason:nth-child(odd) .reason-photo { margin-left: min(-40px, calc(550px - 50vw - 40px)); }
+  .reason:nth-child(even) .reason-photo { margin-right: min(-40px, calc(550px - 50vw - 40px)); }
+  .cheese .wrap { padding-top: 96px; }
+  .ripe-number small { font-size: 40px; }
+  .shelf { gap: 16px; margin-top: 40px; }
+  .cheese-text { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-top: 96px; }
+  .cheese-text .photo { margin-right: 0; border-radius: var(--radius); }
+  .pair { grid-template-columns: 1fr 1fr; margin-top: 64px; }
+  .pair > :last-child { margin-top: 96px; }
+  .history { min-height: 800px; }
+  .history-title { font-size: 56px; }
+  .shops { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; margin-top: 64px; }
+  .shops li { padding: 32px 0; }
+  .map { margin: 0; }
+  .map .link { margin: 8px 0 0; }
+  .faq-button { font-size: 18px; }
+  .final { padding: 280px 0 120px; }
+  .final-title { font-size: 40px; }
+  .final .buttons { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1024px) {
+  .hero-photo { inset: 0; }
+  .hero-photo img { object-position: 50% 40%; }
+  .hero-photo::after { background: linear-gradient(to bottom, rgba(42, 16, 9, .72), rgba(42, 16, 9, .4) 20%, rgba(42, 16, 9, 0) 36%, rgba(42, 16, 9, 0) 48%, rgba(42, 16, 9, .8) 72%, rgba(42, 16, 9, .92)); }
+  .hero-name { font-size: 66px; white-space: nowrap; }
+  .hero-name span { display: inline; }
+  .hero-copy { font-size: 32px; }
+  .hero-copy .phrase { display: inline-block; }
+  .hero-foot { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px 40px; }
+  .hero-copy { grid-column: 1 / -1; }
+  .hero-sub { margin: 0; }
+  .hero .buttons { width: 440px; }
+  .access-grid { grid-template-columns: 5fr 6fr; gap: 64px; margin-top: 64px; }
+  .faq-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; }
+  .faq-list { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="wrap header-inner">
+    <p class="brand">北海道江別市のナチュラルチーズ</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ファーストビュー -->
+<section class="hero">
+  <div class="hero-photo"><picture><source media="(min-width:1024px)" srcset="https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=2200&amp;h=1467&amp;auto=format&amp;fit=crop 2200w" sizes="100vw" width="1600" height="1067"><img src="https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5 800w, https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=1200&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5 1200w" sizes="(min-width:600px) 100vw, 110vw" width="1200" height="1500" alt="広い草地をこちらへ歩いてくる、白黒の乳牛3頭" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.previousElementSibling.remove();this.srcset='';this.src='https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'"></picture></div>
+  <div class="wrap hero-inner">
+    <h1 class="hero-name"><span>米村牧場</span><span>チーズ工房<br class="phone-only">プラッツ</span></h1>
+    <div class="hero-foot">
+      <p class="hero-copy"><span class="phrase">原野は牧場に。</span><span class="phrase">ミルクはチーズに。</span><span class="phrase">江別で生まれる味。</span></p>
+      <p class="hero-sub"><span class="phrase">江別市角山で、乳牛およそ85頭。</span><span class="phrase">自家製ミルクのチーズ工房です。</span></p>
+      <div class="buttons">
+        <a class="button button-main" href="tel:0113846288">電話で問い合わせる</a>
+        <a class="button" href="mailto:yone1024@plum.plala.or.jp?subject=%E3%83%81%E3%83%BC%E3%82%BA%E3%81%AE%E8%B3%BC%E5%85%A5%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 選ばれる理由 -->
+<section class="section" aria-labelledby="reason-title">
+  <div class="wrap">
+    <p class="label" lang="en">REASON</p>
+    <h2 class="title" id="reason-title"><span class="phrase">牛を飼う人が、</span><span class="phrase">チーズまで作る</span></h2>
+    <div class="reasons">
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1545468259-3061e564cf56?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.52" srcset="https://images.unsplash.com/photo-1545468259-3061e564cf56?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.52 800w, https://images.unsplash.com/photo-1545468259-3061e564cf56?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.52 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="800" alt="牛舎に並び、首を伸ばして草を食べる白黒の乳牛" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div>
+          <p class="reason-number">01</p>
+          <h3 class="sub">昭和21年からの牧場で、<span class="phrase">ミルクを搾る</span></h3>
+          <p>原野を開拓して始まった牧場です。いまは乳牛をおよそ85頭飼っています。そのミルクが、チーズの原料です。</p>
+        </div>
+      </article>
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 800w, https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="800" alt="網の上に並ぶ、丸く成形された白いチーズ" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div>
+          <p class="reason-number">02</p>
+          <h3 class="sub">手で作り、<span class="phrase">12か月待つチーズも</span></h3>
+          <p>作っているのはナチュラルチーズです。手作りしたあと、12か月熟成させるものもあります。</p>
+        </div>
+      </article>
+      <article class="reason fade">
+        <div class="photo reason-photo"><img src="https://images.unsplash.com/photo-1618164436241-4473940d1f5c?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1618164436241-4473940d1f5c?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1618164436241-4473940d1f5c?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="800" alt="木の板にのせた、切り口の黄色いチーズとバジル" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1589881133595-a3c085cb731d?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop'"></div>
+        <div>
+          <p class="reason-number">03</p>
+          <h3 class="sub">牧場で買える。<span class="phrase">空港や東京でも買える</span></h3>
+          <p>牧場には直売所と喫茶があります。新千歳空港や、東京のチーズ専門店にも並びます。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- チーズと直売所 -->
+<section class="section dark cheese" aria-labelledby="cheese-title">
+  <div class="photo wide-photo"><img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.47&amp;fp-y=0.48" srcset="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.47&amp;fp-y=0.48 800w, https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.47&amp;fp-y=0.48 1600w" sizes="(min-width:768px) 100vw, 130vw" width="1600" height="1000" alt="石壁の前に積まれた、表皮のついた丸いチーズ。一つは切られて断面が見える" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1589881133595-a3c085cb731d?q=80&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap">
+    <p class="label" lang="en">CHEESE</p>
+    <h2 class="title" id="cheese-title"><span class="phrase">ミルクと、手と、時間。</span><span class="phrase">それがこの味になる</span></h2>
+    <div class="ripe">
+      <p class="ripe-number">12<small>か月熟成</small></p>
+      <div class="shelf fade" role="img" aria-label="1か月目から12か月目までの熟成を、12個のチーズで表した図"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i></div>
+      <p class="shelf-note" aria-hidden="true"><span>1か月目</span><span>12か月目</span></p>
+    </div>
+    <div class="cheese-text">
+      <div class="photo tall-photo"><img src="https://images.unsplash.com/photo-1589881133595-a3c085cb731d?q=80&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.42&amp;fp-z=1.15" srcset="https://images.unsplash.com/photo-1589881133595-a3c085cb731d?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.42&amp;fp-z=1.15 800w, https://images.unsplash.com/photo-1589881133595-a3c085cb731d?q=80&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.42&amp;fp-z=1.15 1000w" sizes="(min-width:768px) 600px, 100vw" width="1000" height="1250" alt="黒い石の皿に盛った、大きく割ったハードチーズ" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop'"></div>
+      <div>
+        <h3 class="sub">ナチュラルチーズ</h3>
+        <p>自家製ミルクで、一つずつ手作りしています。12か月熟成のチーズなどがあります。いま買える種類は、電話かメールでお尋ねください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section deep" aria-labelledby="farm-title">
+  <div class="wrap">
+    <p class="label" lang="en">FARM SHOP</p>
+    <h2 class="title" id="farm-title"><span class="phrase">チーズの先にも、</span><span class="phrase">牧場の楽しみがある</span></h2>
+    <div class="pair">
+      <article class="fade">
+        <div class="photo"><img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="900" alt="わらを敷いた小屋で、わらをくわえて立つ子豚" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1541689221361-ad95003448dc?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+        <h3 class="sub">ホエーミルク豚</h3>
+        <p>チーズを作ると、ホエー（乳清）が出ます。そのホエーで育てた豚も扱っています。</p>
+      </article>
+      <article class="fade late">
+        <div class="photo"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.42" srcset="https://images.unsplash.com/photo-1550583724-b2692b85b150?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.42 800w, https://images.unsplash.com/photo-1550583724-b2692b85b150?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.45&amp;fp-y=0.42 1200w" sizes="(min-width:768px) 600px, 100vw" width="1200" height="900" alt="水差しからグラスへ注がれる牛乳" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1523473827533-2a64d0d36748?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop'"></div>
+        <h3 class="sub">直売所と喫茶</h3>
+        <p>牧場の直売所で、チーズを選べます。喫茶もあるので、ひと休みしていけます。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 牧場の歩み -->
+<section class="history dark" aria-labelledby="history-title">
+  <div class="back-photo"><img src="https://images.unsplash.com/photo-1431683535750-2b9b2371efb7?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1431683535750-2b9b2371efb7?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1431683535750-2b9b2371efb7?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width:768px) 100vw, 180vw" width="1600" height="1067" alt="夕暮れの空の下、地平線まで続く緑の草地" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1441519799174-4ff21e791f45?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap fade">
+    <h2 class="history-title" id="history-title">昭和<span class="upright">21</span>年、<br>原野を拓いた</h2>
+    <div class="history-text">
+      <p class="label" lang="en">HISTORY</p>
+      <p>この牧場は、江別の原野を開拓することから始まりました。</p>
+      <p>拓いた土地で、いまも牛を飼い、チーズを作り続けています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- お買い物の案内 -->
+<section class="section" aria-labelledby="shop-title">
+  <div class="wrap">
+    <p class="label" lang="en">WHERE TO BUY</p>
+    <h2 class="title" id="shop-title"><span class="phrase">江別で、旅先で、</span><span class="phrase">ふるさと納税で買える</span></h2>
+    <ul class="shops fade">
+      <li><h3 class="sub">牧場の直売所</h3><p>作っている場所で買いたい方へ。江別市角山にあります。</p></li>
+      <li><h3 class="sub">新千歳空港</h3><p>北海道の旅の行き帰りに。おみやげにも選べます。</p></li>
+      <li><h3 class="sub">東京のチーズ専門店</h3><p>北海道の外でも、専門店で扱っています。</p></li>
+      <li><h3 class="sub">さとふる（ふるさと納税）</h3><p>寄付のお礼の品として選べます。</p></li>
+    </ul>
+    <p class="shops-note">お探しのチーズがあるときは、先に牧場へお問い合わせください。</p>
+  </div>
+</section>
+
+<!-- アクセス -->
+<section class="section dark" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="label" lang="en">ACCESS</p>
+    <h2 class="title" id="access-title"><span class="phrase">江別市角山555。</span><span class="phrase">牛のいる直売所へ</span></h2>
+    <div class="access-grid">
+      <div class="fade">
+        <dl class="facts">
+          <div><dt>所在地</dt><dd>北海道江別市角山555</dd></div>
+          <div><dt>電話</dt><dd><a class="link" href="tel:0113846288">011-384-6288</a></dd></div>
+          <div><dt>メール</dt><dd><a class="link" href="mailto:yone1024@plum.plala.or.jp?subject=%E3%83%81%E3%83%BC%E3%82%BA%E3%81%AE%E8%B3%BC%E5%85%A5%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">yone1024@plum.plala.or.jp</a></dd></div>
+        </dl>
+        <p class="access-note">営業日と時間は、お出かけの前に電話でお確かめください。</p>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%B1%9F%E5%88%A5%E5%B8%82%E8%A7%92%E5%B1%B1555+%E7%B1%B3%E6%9D%91%E7%89%A7%E5%A0%B4&amp;output=embed" title="米村牧場チーズ工房プラッツの地図" width="600" height="400" loading="lazy"></iframe>
+        <a class="link" href="https://maps.google.com/maps?q=%E5%8C%97%E6%B5%B7%E9%81%93%E6%B1%9F%E5%88%A5%E5%B8%82%E8%A7%92%E5%B1%B1555+%E7%B1%B3%E6%9D%91%E7%89%A7%E5%A0%B4" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="section" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="label" lang="en">FAQ</p>
+      <h2 class="title" id="faq-title"><span class="phrase">買う前に、</span><span class="phrase">知りたいこと</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-1">チーズはどこで買えますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-1">牧場の直売所で買えます。新千歳空港や東京のチーズ専門店、さとふるでも扱っています。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">直売所では何ができますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-2">チーズの購入と、喫茶の利用ができます。販売と喫茶の両方を行っているためです。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">贈り物にできますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-3">はい、贈り物にも選べます。発送や包み方は確認が必要なため、先にお問い合わせください。</p>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-4">牧場のチーズは何が違いますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+        <p class="faq-answer" id="faq-4">自分たちで飼う牛のミルクから作ることです。牧場が直営する工房だから、できる作り方です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最終CTA -->
+<section class="final dark" aria-labelledby="final-title">
+  <div class="back-photo"><img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.5 800w, https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.5 1600w" sizes="(min-width:768px) 100vw, 180vw" width="1600" height="1067" alt="夕日の草地で、こちらをのぞき込む白黒の牛" loading="lazy" onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1567513068697-fca8c2af4528?q=80&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop'"></div>
+  <div class="wrap fade">
+    <h2 class="final-title" id="final-title"><span class="phrase">原野は牧場に。</span><span class="phrase">ミルクはチーズに。</span><span class="phrase">江別で生まれる味。</span></h2>
+    <p class="final-text"><span class="phrase">種類のこと、買い方のこと。</span><span class="phrase">牧場へ直接お尋ねください。</span></p>
+    <div class="buttons">
+      <a class="button button-main" href="tel:0113846288">電話で問い合わせる</a>
+      <a class="button" href="mailto:yone1024@plum.plala.or.jp?subject=%E3%83%81%E3%83%BC%E3%82%BA%E3%81%AE%E8%B3%BC%E5%85%A5%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-name"><span class="phrase">米村牧場</span><span class="phrase">チーズ工房プラッツ</span></p>
+    <p>北海道江別市角山555</p>
+    <p><a class="link" href="tel:0113846288">011-384-6288</a></p>
+    <p><a class="link" href="mailto:yone1024@plum.plala.or.jp?subject=%E3%83%81%E3%83%BC%E3%82%BA%E3%81%AE%E8%B3%BC%E5%85%A5%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">yone1024@plum.plala.or.jp</a></p>
+    <p class="note">このサイトは米村牧場チーズ工房プラッツの紹介ページです。写真はイメージです。</p>
+    <p class="credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="fixed-bar"><a href="tel:0113846288">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll(".faq-button").forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute("aria-controls"));
+    answer.hidden = true;
+    button.addEventListener("click", function () {
+      var open = button.getAttribute("aria-expanded") === "true";
+      button.setAttribute("aria-expanded", String(!open));
+      answer.hidden = open;
+    });
+  });
+  var items = document.querySelectorAll(".fade");
+  var bar = document.querySelector(".fixed-bar");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(function (item) { item.classList.add("is-visible"); });
+    bar.classList.add("is-shown");
+    return;
+  }
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle("is-shown", !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector(".hero"));
+  // スクロールに合わせたフェードイン
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  items.forEach(function (item) { observer.observe(item); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
